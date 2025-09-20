@@ -13,14 +13,18 @@
     <header class="header">
         <nav class="navbar">
             <div class="nav-brand">
-                <h1 class="logo">HARD SOLUTION</h1>
+                <img src="assets/logos/hard-solution-black.png" alt="Hard Solution" class="logo-image">
             </div>
             <ul class="nav-menu">
-                <li><a href="#about">About</a></li>
-                <li><a href="#events">Events</a></li>
-                <li><a href="#merch">Merch</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li class="language-toggle">🇸🇰 SK</li>
+                <li><a href="#about" data-sk="O nás" data-en="About">O nás</a></li>
+                <li><a href="#events" data-sk="Eventy" data-en="Events">Eventy</a></li>
+                <li><a href="#members" data-sk="Členovia" data-en="Members">Členovia</a></li>
+                <li><a href="#merch" data-sk="Merch" data-en="Merch">Merch</a></li>
+                <li><a href="#gallery" data-sk="Galéria" data-en="Gallery">Galéria</a></li>
+                <li class="language-toggle" data-current-lang="sk">
+                    <span class="lang-sk active">🇸🇰 SK</span>
+                    <span class="lang-en">🇺🇸 EN</span>
+                </li>
             </ul>
             <div class="hamburger">
                 <span></span>
@@ -32,78 +36,206 @@
 
     <main>
         <section class="hero">
+            <video class="hero-video" autoplay muted loop playsinline preload="auto" id="hero-video-debug">
+                <source src="videos/2022395-hd_1920_1080_30fps.mp4" type="video/mp4">
+                <source src="videos/hero-background.webm" type="video/webm">
+                Your browser does not support the video tag.
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="hero-bottom-fade"></div>
             <div class="hero-content">
-                <div class="social-links">
-                    <p>Instagram: @hardsolutionsk</p>
-                    <p>TikTok: @hardsolutionsk</p>
+                <!-- Hero content removed - video speaks for itself -->
+            </div>
+            
+            <!-- Upcoming Event Card in Hero -->
+            <div class="hero-upcoming-event">
+                <div class="upcoming-event-card">
+                    <div class="upcoming-event-image">
+                        <img src="images/events/upcoming-event.jpg" alt="Upcoming Event">
+                        <div class="coming-soon-overlay" data-sk="ČOSKORO" data-en="COMING SOON">ČOSKORO</div>
+                    </div>
+                    <div class="upcoming-event-info">
+                        <h2 class="upcoming-event-title">HARD SOLUTION SPRING</h2>
+                        <p class="upcoming-event-subtitle">BASS & BREAKS</p>
+                        <p class="upcoming-event-date">15.03.2025</p>
+                        <p class="upcoming-event-venue">FUGA, Bratislava</p>
+                        <p class="upcoming-event-artists">LINEUP TBA</p>
+                        <button class="btn btn-primary upcoming-event-btn" data-sk="TICKETS SOON" data-en="TICKETS SOON">TICKETS SOON</button>
+                    </div>
                 </div>
             </div>
+            
         </section>
 
         <section id="events" class="events-section">
             <div class="container">
-                <h2 class="section-title">EVENTS</h2>
-                <p class="section-subtitle">TICKETS ON SALE</p>
-                
-                <div class="events-grid">
-                    <div class="event-card">
+                <h2 class="section-title" data-sk="PREDOŠLÉ EVENTY" data-en="PAST EVENTS">PREDOŠLÉ EVENTY</h2>
+                <div class="events-grid past-events-grid">
+                    <div class="event-card sold-out">
                         <div class="event-image">
-                            <img src="images/event1.jpg" alt="Hard Bass Night">
+                            <img src="images/events/undergrowth.jpg" alt="Grill and Kill">
+                            <div class="sold-out-overlay" data-sk="VYPREDANÉ" data-en="SOLD OUT">VYPREDANÉ</div>
                         </div>
                         <div class="event-info">
-                            <h3>HARD BASS NIGHT</h3>
-                            <p class="event-date">25.01.2025</p>
-                            <p class="event-venue">Club XYZ, Bratislava</p>
-                            <button class="btn btn-primary">KÚPIŤ LÍSTKY</button>
+                            <h3>GRILL AND KILL</h3>
+                            <p class="event-date">23.08.2025</p>
+                            <p class="event-venue">FUGA, Bratislava</p>
+                            <p class="event-artists">SKA x KURWASTYLE PROJECT</p>
+                            <p class="event-features" data-sk="GULÁŠ • GRILL • MERCH • BEER PONG" data-en="GOULASH • GRILL • MERCH • BEER PONG">GULÁŠ • GRILL • MERCH • BEER PONG</p>
                         </div>
                     </div>
                     
                     <div class="event-card sold-out">
                         <div class="event-image">
-                            <img src="images/event2.jpg" alt="Techno Revolution">
-                            <div class="sold-out-overlay">SOLD OUT</div>
+                            <img src="images/events/grill-and-kill.jpg" alt="Hard Solution Undergrowth">
+                            <div class="sold-out-overlay" data-sk="VYPREDANÉ" data-en="SOLD OUT">VYPREDANÉ</div>
                         </div>
                         <div class="event-info">
-                            <h3>TECHNO REVOLUTION</h3>
-                            <p class="event-date">15.01.2025</p>
-                            <p class="event-venue">Warehouse, Košice</p>
+                            <h3>HARD SOLUTION</h3>
+                            <p class="event-subtitle">UNDERGROWTH</p>
+                            <p class="event-date">11.7.2025</p>
+                            <p class="event-venue">FUGA, Bratislava</p>
+                            <p class="event-artists">STRANGE POSITION, KROSS, DEER</p>
                         </div>
                     </div>
                     
                     <div class="event-card sold-out">
                         <div class="event-image">
-                            <img src="images/event3.jpg" alt="Electronic Paradise">
-                            <div class="sold-out-overlay">SOLD OUT</div>
+                            <img src="images/events/hardcore-clash.jpg" alt="Hardcore Clash">
+                            <div class="sold-out-overlay" data-sk="VYPREDANÉ" data-en="SOLD OUT">VYPREDANÉ</div>
                         </div>
                         <div class="event-info">
-                            <h3>ELECTRONIC PARADISE</h3>
-                            <p class="event-date">08.01.2025</p>
-                            <p class="event-venue">Arena, Žilina</p>
+                            <h3>HARDCORE CLASH</h3>
+                            <p class="event-subtitle">EAST vs WEST</p>
+                            <p class="event-date">13.6.2025</p>
+                            <p class="event-venue">FUGA, Bratislava</p>
+                            <p class="event-artists">KROSS & HELLCAP, DEER & BARYONYX</p>
                         </div>
                     </div>
                     
                     <div class="event-card sold-out">
                         <div class="event-image">
-                            <img src="images/event4.jpg" alt="Underground Sessions">
-                            <div class="sold-out-overlay">SOLD OUT</div>
+                            <img src="images/events/gabber-solution.jpg" alt="Gabber Solution">
+                            <div class="sold-out-overlay" data-sk="VYPREDANÉ" data-en="SOLD OUT">VYPREDANÉ</div>
                         </div>
                         <div class="event-info">
-                            <h3>UNDERGROUND SESSIONS</h3>
-                            <p class="event-date">20.12.2024</p>
-                            <p class="event-venue">Bunker, Trnava</p>
+                            <h3>GABBER SOLUTION</h3>
+                            <p class="event-date">7.2.2025</p>
+                            <p class="event-venue">FUGA, Bratislava</p>
+                            <p class="event-artists">ROB2SPEED & KROSS, DEER & ANDYGTP</p>
+                            <div class="event-price">10€</div>
+                        </div>
+                    </div>
+                    
+                    <div class="event-card sold-out">
+                        <div class="event-image">
+                            <img src="images/events/halloween-night.jpg" alt="Hell-o-ween Night">
+                            <div class="sold-out-overlay" data-sk="VYPREDANÉ" data-en="SOLD OUT">VYPREDANÉ</div>
+                        </div>
+                        <div class="event-info">
+                            <h3>HELL-O-WEEN NIGHT</h3>
+                            <p class="event-date">2.11.2024</p>
+                            <p class="event-venue">WAX2, Bratislava</p>
+                            <p class="event-artists">MILAN LIESKOVSKY, IMPURE, DEER</p>
                         </div>
                     </div>
                 </div>
                 
                 <div class="see-all">
-                    <button class="btn btn-outline">SEE ALL EVENTS</button>
+                    <button class="btn btn-outline" data-sk="VIAC O NAŠICH EVENTOCH" data-en="MORE ABOUT OUR EVENTS">VIAC O NAŠICH EVENTOCH</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="members" class="members-section">
+            <div class="container">
+                <h2 class="section-title" data-sk="NAŠI DJ-I" data-en="OUR DJs">NAŠI DJ-I</h2>
+                <p class="section-subtitle" data-sk="BOOK SI SVOJHO OBĽUBENÉHO DJ-A" data-en="BOOK YOUR FAVORITE DJ">BOOK SI SVOJHO OBĽUBENÉHO DJ-A</p>
+                
+                <div class="dj-carousel">
+                    <div class="dj-carousel-container">
+                        <div class="dj-carousel-track">
+                            <div class="dj-card">
+                                <div class="dj-image">
+                                    <img src="images/djs/dj1.jpg" alt="DJ KROSS">
+                                    <div class="dj-overlay"></div>
+                                </div>
+                                <div class="dj-info">
+                                    <h3 class="dj-name">KROSS</h3>
+                                    <p class="dj-description" data-sk="Spečializuje sa na tvrdé beat-y a energické set-y." data-en="Specializes in hard beats and energetic sets.">Spečializuje sa na tvrdé beat-y a energické set-y.</p>
+                                    <button class="btn btn-primary dj-book-btn" data-sk="BOOKING" data-en="BOOKING">BOOKING</button>
+                                </div>
+                            </div>
+                            
+                            <div class="dj-card">
+                                <div class="dj-image">
+                                    <img src="images/djs/dj2.jpg" alt="DJ DEER">
+                                    <div class="dj-overlay"></div>
+                                </div>
+                                <div class="dj-info">
+                                    <h3 class="dj-name">DEER</h3>
+                                    <p class="dj-description" data-sk="Prinies energiu a atmosféru na každý event." data-en="Brings energy and atmosphere to every event.">Prinies energiu a atmosféru na každý event.</p>
+                                    <button class="btn btn-primary dj-book-btn" data-sk="BOOKING" data-en="BOOKING">BOOKING</button>
+                                </div>
+                            </div>
+                            
+                            <div class="dj-card">
+                                <div class="dj-image">
+                                    <img src="images/djs/dj3.jpg" alt="DJ HELLCAP">
+                                    <div class="dj-overlay"></div>
+                                </div>
+                                <div class="dj-info">
+                                    <h3 class="dj-name">HELLCAP</h3>
+                                    <p class="dj-description" data-sk="Mladý talent s veľkým potenciálom." data-en="Young talent with great potential.">Mladý talent s veľkým potenciálom.</p>
+                                    <button class="btn btn-primary dj-book-btn" data-sk="BOOKING" data-en="BOOKING">BOOKING</button>
+                                </div>
+                            </div>
+                            
+                            <div class="dj-card">
+                                <div class="dj-image">
+                                    <img src="images/djs/dj5.jpg" alt="FALTO">
+                                    <div class="dj-overlay"></div>
+                                </div>
+                                <div class="dj-info">
+                                    <h3 class="dj-name">FALTO</h3>
+                                    <p class="dj-description" data-sk="Inovativne sety s unikátnym zvukom." data-en="Innovative sets with unique sound.">Inovativne sety s unikátnym zvukom.</p>
+                                    <button class="btn btn-primary dj-book-btn" data-sk="BOOKING" data-en="BOOKING">BOOKING</button>
+                                </div>
+                            </div>
+                            
+                            <div class="dj-card">
+                                <div class="dj-image">
+                                    <img src="images/djs/dj6.jpg" alt="IMPURE">
+                                    <div class="dj-overlay"></div>
+                                </div>
+                                <div class="dj-info">
+                                    <h3 class="dj-name">IMPURE</h3>
+                                    <p class="dj-description" data-sk="Temné a intenzívne beat-y pre atmosféru." data-en="Dark and intense beats for atmosphere.">Temné a intenzívne beat-y pre atmosféru.</p>
+                                    <button class="btn btn-primary dj-book-btn" data-sk="BOOKING" data-en="BOOKING">BOOKING</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Carousel Navigation -->
+                    <button class="carousel-btn carousel-prev" data-direction="prev">‹</button>
+                    <button class="carousel-btn carousel-next" data-direction="next">›</button>
+                    
+                    <!-- Carousel Dots -->
+                    <div class="carousel-dots">
+                        <button class="carousel-dot active" data-slide="0"></button>
+                        <button class="carousel-dot" data-slide="1"></button>
+                        <button class="carousel-dot" data-slide="2"></button>
+                        <button class="carousel-dot" data-slide="3"></button>
+                        <button class="carousel-dot" data-slide="4"></button>
+                    </div>
                 </div>
             </div>
         </section>
 
         <section id="merch" class="merchandise-section">
             <div class="container">
-                <h2 class="section-title">MERCHANDISE</h2>
+                <h2 class="section-title" data-sk="MERCHANDISE" data-en="MERCHANDISE">MERCHANDISE</h2>
                 
                 <div class="merch-grid">
                     <div class="merch-item">
@@ -143,7 +275,7 @@
 
         <section id="gallery" class="gallery-section">
             <div class="container">
-                <h2 class="section-title">GALLERY</h2>
+                <h2 class="section-title" data-sk="GALÉRIA" data-en="GALLERY">GALÉRIA</h2>
                 
                 <div class="gallery-grid">
                     <div class="gallery-item">
@@ -167,18 +299,18 @@
                 </div>
                 
                 <div class="show-more">
-                    <button class="btn btn-outline">SHOW MORE</button>
+                    <button class="btn btn-outline" data-sk="ZOBRAZIŤ VIAC" data-en="SHOW MORE">ZOBRAZIŤ VIAC</button>
                 </div>
             </div>
         </section>
 
         <section class="newsletter-section">
             <div class="container">
-                <h2>Be the first to know.</h2>
-                <p>Join the list for VIP updates, early ticket access, and exclusive surprises.</p>
+                <h2 data-sk="Buď prvý, ktorý sa to dozvie." data-en="Be the first to know.">Buď prvý, ktorý sa to dozvie.</h2>
+                <p data-sk="Prihlás sa na zoznam pre VIP aktualízcie, raný prístup k lístkom a exklúzivne prekvapenia." data-en="Join the list for VIP updates, early ticket access, and exclusive surprises.">Prihlás sa na zoznam pre VIP aktualízcie, raný prístup k lístkom a exklúzivne prekvapenia.</p>
                 <form class="newsletter-form">
-                    <input type="email" placeholder="Enter your email" required>
-                    <button type="submit" class="btn btn-primary">JOIN THE LIST</button>
+                    <input type="email" placeholder="Zadaj svoj email" data-sk-placeholder="Zadaj svoj email" data-en-placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-primary" data-sk="PRIHLAŠ SA" data-en="JOIN THE LIST">PRIHLAŠ SA</button>
                 </form>
             </div>
         </section>
@@ -188,11 +320,11 @@
         <div class="container">
             <div class="footer-content">
                 <div class="social-links">
-                    <p>Instagram: @hardsolutionsk</p>
+                    <p>Instagram: @hard.solution</p>
                     <p>TikTok: @hardsolutionsk</p>
                 </div>
                 <div class="language-selector">
-                    <p>Language: 🇸🇰 SK</p>
+                    <p data-sk="Jazyk: 🇸🇰 SK" data-en="Language: 🇸🇰 SK">Jazyk: 🇸🇰 SK</p>
                 </div>
             </div>
             <div class="footer-bottom">
